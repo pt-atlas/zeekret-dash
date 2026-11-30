@@ -3,6 +3,8 @@
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
 ## Zeekret Dash 1.28 betas (pre-release)
+- **1.28.beta3:** **battery at arrival** takes the car's battery size from the phone, so the Map link page no longer
+  has a Battery size setting (it shows the size in use).
 - **1.28.beta2:** **battery at arrival** uses the consumption the phone sends with the live Google Maps route (when the
   phone sends one), so the car's % matches the phone's plan more closely. Texts on the Map link page now name only the
   Zeekret phone app.

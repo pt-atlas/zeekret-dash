@@ -132,7 +132,7 @@ How to set it up:
   the phone app*. In the Zeekret phone app (Settings ▸ Zeekret Dash) tap **Scan car code** and
   point the phone at the QR, or type the code. **Unlink** in the phone app forgets the car.
 - **Allow location** on the Map link page (needed for shared places and home).
-- **Battery size:** 75 or 100 kWh. **Where it shows:** head unit, HUD or both.
+- **Battery size:** comes from the phone (1.28 beta 3+); 100 kWh until it has sent one. **Where it shows:** head unit, HUD or both.
 - On the head unit, **drag** the panel to move it and **pinch** to resize it; a **Reset** button shows for 5 s.
 - It hides while the car is in **P**. On the head unit it also hides while a blindspot camera picture is showing;
   on the HUD it stays up the whole time you drive.
