@@ -3,6 +3,9 @@
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
 ## Zeekret Dash 1.28 betas (pre-release)
+- **1.28.beta2:** **battery at arrival** uses the consumption the phone sends with the live Google Maps route (when the
+  phone sends one), so the car's % matches the phone's plan more closely. Texts on the Map link page now name only the
+  Zeekret phone app.
 - **1.28.beta1:** a **Charger button** (lightning bolt) above the floating panel button: tap it for the fast chargers
   nearby at any battery level (needs Nearby Charger for the car). A charger card opened with the button closes for good
   on ✕; one that opened by itself (battery at 30 %) comes back after another 10 km. The car's **blindspot lamp** now
