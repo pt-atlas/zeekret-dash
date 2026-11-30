@@ -2,6 +2,14 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.29 (release)
+- **HUD battery panel in Google Maps' order:** line 1 = time left, line 2 = km left · 🏁 arrival time · battery %
+  (the battery part still turns orange / red when low), so the HUD and the head unit read alike.
+- **Battery at arrival:** uses the consumption and the battery size the phone sends with the live Google Maps route;
+  the Battery size setting is gone from the Map link page.
+- **Charger button** above the floating panel button (fast chargers nearby at any battery level); a charger card that
+  opened by itself comes back after another 10 km; the blindspot lamp opens that side's camera from **30 km/h**.
+
 ## Zeekret Dash 1.28 betas (pre-release)
 - **1.28.beta3:** **battery at arrival** takes the car's battery size from the phone, so the Map link page no longer
   has a Battery size setting (it shows the size in use).
