@@ -15,7 +15,7 @@ Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pag
   equal and centred. The rearview mirror and Trailer buttons are off for now (Trailer mode is a card in the panel).
   Keep your eyes on the road: let a passenger use the panel, or stop first.
 - **HUD battery panel:** top line = arrival time (🏁 07:24); below it time left · km left · battery at arrival,
-  only the battery part orange or red when low. Time left follows Google Maps more closely (with Maps Link 1.5).
+  only the battery part orange or red when low. Time left follows Google Maps more closely.
 - **Update notice:** Home shows a card when a newer version is out on zeekret.pages.dev (Download / Later).
 
 ## Zeekret Dash 1.27 betas (pre-release)
@@ -23,8 +23,8 @@ Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pag
   open; when a newer version is out, Home shows a card with **Download** and **Later**. Cars on a beta are told about new
   betas and releases, cars on a release only about releases. Earlier versions can't do this: install this one once by hand.
 - **1.27.beta9:** the HUD's **time left** now counts to the middle of Google's arrival minute ("Arrive 20:05" can mean
-  20:05:00-20:05:59), so it no longer reads a minute under Google Maps / Android Auto about half the time. Pairs with
-  **Zeekret Maps Link 1.5**, which sends a new arrival time to the car at once instead of up to 15 s later.
+  20:05:00-20:05:59), so it no longer reads a minute under Google Maps / Android Auto about half the time. A new
+  arrival time from the phone now reaches the car at once instead of up to 15 s later.
 - **1.27.beta8:** on the HUD, the battery panel's **top line shows only the arrival time** (🏁 07:24); the line below
   reads **time left · km left · battery at arrival** (18 min · 23.4 km · 🔋 76%), with only the battery part in orange
   or red when it is low. The floating panel sits **7 % in from the top and bottom** (left 3 %, right edge 89 %).
@@ -81,23 +81,23 @@ Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pag
   at least 3 px wide, so it never disappears. Near the destination the bar ends at the destination with a 🏁 flag.
 
 ## Zeekret Dash 1.26
-- Everything from 1.25 beta 1: HUD **traffic bar of the next 50 km** (with Zeekret Maps Link 1.4.1), only the battery %
+- Everything from 1.25 beta 1: HUD **traffic bar of the next 50 km**, only the battery %
   coloured, time left **1 h 25 m**.
 - Head-unit battery panel: default spot **0.5 cm lower** (every car moves to it once; Reset goes there).
 
 ## Zeekret Dash 1.25 betas
 - **1.25.beta1:** HUD battery panel line 3 = a small coloured **traffic bar of the next 50 km** (blue clear, orange slow,
-  red jam; white dot = your car), from Zeekret Maps Link 1.4 (Android 16 phone, Google Maps navigating). Only the battery
+  red jam; white dot = your car), from Google Maps' traffic on the phone. Only the battery
   % turns orange / red when low. Time left over an hour reads **1 h 25 m**.
 
 ## Zeekret Dash 1.25
-- **Link by QR:** Map link (side menu) shows the pair code as a QR. The Zeekret phone app (.64) and Zeekret Maps Link
-  (1.3) link to the car by scanning it (**Scan car code**), no typing. **New code** breaks every link at once.
+- **Link by QR:** Map link (side menu) shows the pair code as a QR. The Zeekret phone app (.64)
+  links to the car by scanning it (**Scan car code**), no typing. **New code** breaks every link at once.
 - Everything from the 1.24 betas below: HUD time left, and the car licence + Renew on the linked Zeekret phone app.
 
 ## Zeekret Dash 1.24 betas (pre-release)
 - **1.24.beta1:** HUD battery panel line 1 shows the time left next to the arrival time: **🏁 08:25 · 18 min**
-  (**1 h 25** over an hour). Only with a live Google Maps route (Zeekret Maps Link).
+  (**1 h 25** over an hour). Only with a live Google Maps route.
 - **1.24.beta2:** the car can be linked to the Zeekret phone app (type the car's pair code in Zeekret ▸ Settings ▸
   Zeekret Dash; Zeekret .63 or newer). The phone then shows this car's licence with a **Renew** button. Only a one-way
   hash of the pair code is sent, never the code itself.
@@ -151,7 +151,7 @@ Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pag
   big, hidden in P.
 
 ## Zeekret Dash 1.19
-- Battery at arrival **live from Google Maps** with the new phone app Zeekret Maps Link: exact km left and arrival time,
+- Battery at arrival **live from Google Maps**: exact km left and arrival time,
   follows every destination change. **Home** and **saved places** (the last 10 shared). Clear destination.
 
 ## Zeekret Dash 1.18

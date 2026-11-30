@@ -8,7 +8,6 @@ while Google Maps navigates on your phone.
 |---|---|---|
 | **[Zeekret](https://github.com/pt-atlas/zeekret-updates)** | Phone + Wear OS watch | Bluetooth digital key, remote control, stats, widget |
 | **Zeekret Dash** (this one) | Car head unit | Everything below |
-| **[Zeekret Maps Link](https://github.com/pt-atlas/zeekret-maps-link)** | Phone | Sends your live Google Maps route to Zeekret Dash for **battery at arrival**. Works without the Zeekret phone app; link it with Zeekret Dash's pair code |
 
 **Guides:** [Automation guide with examples](docs/guide/automation.md)
 
@@ -16,7 +15,7 @@ while Google Maps navigates on your phone.
 screen** and download **Zeekret Dash** (Experimental) under **🚗 Zeekr 7X side app**. Opening the link on a phone or
 computer won't install it on the car. The newest build is always on zeekret.pages.dev; the
 [releases page](https://github.com/pt-atlas/zeekret-dash/releases/latest) may hold an older one.
-The same page has a **📱 Phone apps** section with Zeekret and Zeekret Maps Link.
+The same page has a **📱 Phone apps** section with Zeekret.
 What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 
 > This repository holds **documentation only, no source code**. Zeekret Dash is closed-source.
@@ -116,8 +115,6 @@ Shows the **battery % you'll arrive with** on the head unit and / or the HUD (de
 - **HUD:** two centred lines with no background, the **arrival time on top** and the battery % with the km left
   under it: **🏁 07:24** / **🔋 76% · 23.4 km**. Without an arrival time (a shared place or home) the top line shows
   the km instead: **🏁 23.4 km** / **🔋 76%**.
-- **Traffic bar (1.25 beta 1+):** line 3 on the HUD is a small coloured bar of the next 15 minutes (blue clear, orange slow,
-  red jam), when Zeekret Maps Link 1.4 sends Google Maps' traffic.
 - **Colours follow the %:** 🔋 white from 21 %, **🪫 orange** from 1 to 20 %, **🪫 0% red with a red glow** if you won't
   make it.
 
@@ -125,17 +122,14 @@ Tap the **Battery at arrival** card on Home to turn it on or off; hold it, or pi
 settings.
 
 Where the destination comes from, first match wins:
-1. **Live Google Maps route** from the phone app **[Zeekret Maps Link](https://github.com/pt-atlas/zeekret-maps-link)**:
-   the exact km left on Google's route, updated every few seconds. Change the destination in Google Maps and the car
-   follows. With stops, the % is for the final destination.
-2. **A shared place:** in Google Maps on the phone tap a place ▸ **Share ▸ Zeekret ▸ Battery at arrival** (Zeekret
+1. **A shared place:** in Google Maps on the phone tap a place ▸ **Share ▸ Zeekret ▸ Battery at arrival** (Zeekret
    phone app .60 or newer), or a **saved place** picked on the Map link page. Km left = the car's GPS straight-line
    distance × 1.3. It hides when you arrive (within 300 m).
-3. **Home** ("This is home" on the Map link page): shown when you're more than 1 km away and nothing else is set.
+2. **Home** ("This is home" on the Map link page): shown when you're more than 1 km away and nothing else is set.
 
 How to set it up:
 - **Link the phone:** the Map link page shows the car's **pair code** (like `ABCD-EFGH`) and a **QR** under *Link with
-  the phone app*. In Zeekret Maps Link and / or the Zeekret phone app (Settings ▸ Zeekret Dash) tap **Scan car code** and
+  the phone app*. In the Zeekret phone app (Settings ▸ Zeekret Dash) tap **Scan car code** and
   point the phone at the QR, or type the code. **Unlink** in the phone app forgets the car.
 - **Allow location** on the Map link page (needed for shared places and home).
 - **Battery size:** 75 or 100 kWh. **Where it shows:** head unit, HUD or both.
@@ -155,8 +149,6 @@ Suggests the **3 nearest fast chargers (DC, 120 kW and up)** on the head unit wh
 - Tap the **Nearby Charger** card on Home to turn it on. It adds two automation rules (and turns Automation on):
   1. **Car switched on**, only if the battery is **below 30 %**;
   2. **Battery drops to 30 %**.
-- **Tap a charger** to navigate there: it opens in Google Maps on your phone (and Android Auto), with
-  [Zeekret Maps Link](https://github.com/pt-atlas/zeekret-maps-link) 1.2 or newer while Google Maps navigation runs.
 - The suggestions card stays until you close it (✕). While you drive, the distances update and after 10 km it
   searches again.
 - Off: both rules are removed.
