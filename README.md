@@ -134,7 +134,7 @@ How to set it up:
 - **Allow location** on the Map link page (needed for shared places and home).
 - **Battery size:** comes from the phone (1.28 beta 3+); 100 kWh until it has sent one. **Where it shows:** head unit, HUD or both.
 - On the head unit, **drag** the panel to move it and **pinch** to resize it; a **Reset** button shows for 5 s.
-- It hides while the car is in **P**. On the head unit it also hides while a blindspot camera picture is showing;
+- It hides while the car is in **P**, except on the HUD while a live Google Maps route is running (1.31). On the head unit it also hides while a blindspot camera picture is showing;
   on the HUD it stays up the whole time you drive.
 
 How the % is worked out: with the car's average consumption (sent by the phone), battery % − km × kWh per 100 km ÷

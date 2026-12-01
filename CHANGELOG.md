@@ -2,6 +2,10 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.31 (release)
+- **HUD battery panel in any gear while Google Maps navigates** (P included); without navigation it still hides in P.
+- The battery icon after the % on the HUD is 15 % smaller.
+
 ## Zeekret Dash 1.30 (release)
 - **HUD battery panel:** line 1 = 🏁 time left (e.g. 🏁 20 min), line 2 = km left · arrival time · battery %
   with the battery icon after it (12 km · 19:59 · 68%🔋); the battery part still turns orange / red when low.
