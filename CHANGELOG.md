@@ -2,6 +2,13 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 1 (pre-release)
+- **Charge-to % at a planned charging stop:** when Google Maps plans a charging stop next and the phone sends it,
+  the HUD's top line adds how far to charge there to reach the stop after it with 10 % left (🏁 20 min · ⚡55%).
+- **Battery at arrival turns red at 5 % or less** (was only at 0 %); orange stays 6–20 %.
+- **Old figures are marked:** when no new route update has come from the phone for 30 s (no signal, tunnel), the
+  km show "≈" until updates come in again.
+
 ## Zeekret Dash 1.32 (release)
 - **The HUD keeps up with Google Maps:** the live route is fetched every 5 s while driving (was 15 s), and between
   updates the km left count down every second from the car's own speed, so the HUD and the head unit read alike.
