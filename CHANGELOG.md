@@ -2,6 +2,10 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.32 (release)
+- **The HUD keeps up with Google Maps:** the live route is fetched every 5 s while driving (was 15 s), and between
+  updates the km left count down every second from the car's own speed, so the HUD and the head unit read alike.
+
 ## Zeekret Dash 1.31 (release)
 - **HUD battery panel in any gear while Google Maps navigates** (P included); without navigation it still hides in P.
 - The battery icon after the % on the HUD is 15 % smaller.
