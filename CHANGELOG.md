@@ -2,6 +2,10 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 3 (pre-release)
+- **Choose the charge reserve:** Battery at arrival ▸ Charge to ▸ "Arrive with at least" 10 %, 20 % or 30 %
+  (default 30 %). The HUD's charge-to % plans for reaching the next stop with that much left.
+
 ## Zeekret Dash 1.33 beta 2 (pre-release)
 - **Charge-to % at a charging stop, worked out on the car:** Google Maps only tells the car the distance to the next
   stop. Once you are at a charging stop and Google moves on to the next leg, the HUD's top line shows how far to charge
