@@ -2,6 +2,11 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 4 (pre-release)
+- **Charge-to % only when it matters:** the HUD's ⚡ figure now shows only while the car is charging (in P with the
+  battery % going up) or when a charging stop is planned next. Before a trip that needs no charge it no longer
+  appears, even if you would arrive a little under your reserve.
+
 ## Zeekret Dash 1.33 beta 3 (pre-release)
 - **Choose the charge reserve:** Battery at arrival ▸ Charge to ▸ "Arrive with at least" 10 %, 20 % or 30 %
   (default 30 %). The HUD's charge-to % plans for reaching the next stop with that much left.
