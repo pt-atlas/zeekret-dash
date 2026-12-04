@@ -2,6 +2,10 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 5 (pre-release)
+- **Distance on the HUD like Google on the head unit:** under 1 km it now shows metres (500 m, 480 m, 460 m … in
+  20 m steps), and under 100 m in 10 m steps (90 m, 80 m …). From 1 km up it stays in km.
+
 ## Zeekret Dash 1.33 beta 4 (pre-release)
 - **Charge-to % only when it matters:** the HUD's ⚡ figure now shows only while the car is charging (in P with the
   battery % going up) or when a charging stop is planned next. Before a trip that needs no charge it no longer
