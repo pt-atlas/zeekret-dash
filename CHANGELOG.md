@@ -2,6 +2,16 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 7 (pre-release)
+- **Warning when you'd arrive under your reserve:** on a live Google Maps route with no charging stop planned, if
+  the arrival % stays under your "Arrive with at least" setting, the HUD shows "⚠ Under 30% at arrival" once per
+  route and the Nearby Charger panel comes up (when charger search is on for your car).
+- **Charging countdown:** at a charger the HUD shows how long until the charge-to %, e.g. "⚡62% · 14 min", taken
+  from how fast the battery is really rising; "⚡62% ✓" when you can go.
+- **HUD keeps up faster:** the live route is read every 2 s while navigating (was 5 s).
+- The "Map link" menu is now "Battery at arrival". Old test tools on the Car page and the unused traffic bar are
+  gone. New installs show the battery panel on the HUD only (change it in Battery at arrival ▸ Where it shows).
+
 ## Zeekret Dash 1.33 beta 6 (pre-release)
 - **Low-speed emergency braking on Home:** a card on Home and on the floating panel shows whether it is on and
   switches it with one tap (hold opens the Car page). It takes the place of Night dimming, which is still in the
