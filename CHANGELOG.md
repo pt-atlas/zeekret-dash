@@ -2,6 +2,11 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 8 (pre-release)
+- **Nearby Charger closes after charging:** a charger panel that came up by itself on low battery now closes once
+  the battery has charged 10 % or more, and no longer comes back after the next 10 km. A panel you open with the
+  Charger button stays until you close it.
+
 ## Zeekret Dash 1.33 beta 7 (pre-release)
 - **Warning when you'd arrive under your reserve:** on a live Google Maps route with no charging stop planned, if
   the arrival % stays under your "Arrive with at least" setting, the HUD shows "⚠ Under 30% at arrival" once per
