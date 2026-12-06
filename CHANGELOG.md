@@ -2,6 +2,11 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 10 (pre-release)
+- **Next turn on one line:** the HUD's next turn now fits in the middle between the two blindspot camera pictures,
+  never touching them: the arrow, the distance (same size as the HUD's second line), then the lanes, or the road
+  name when there are no lanes.
+
 ## Zeekret Dash 1.33 beta 9 (pre-release)
 - **Next turn on the HUD:** while Google Maps navigates over Android Auto (with Zeekret+ beta 14 on the phone), the
   HUD shows Google's next turn near its lower edge: a turn arrow, the distance counting down, the road name and,
