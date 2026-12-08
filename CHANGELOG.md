@@ -2,6 +2,16 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.34 (release)
+The 1.33 betas, now the release:
+- **Charge-to % at a planned charging stop**, worked out on the car, with a choice of reserve (10, 20 or 30 %), and a
+  **warning when you'd arrive under your reserve**.
+- **Charging countdown** at a charger ("⚡62% · 14 min"); the ⚡ figure shows only while charging.
+- **HUD like Google on the head unit:** metres under 1 km, read every 2 s while navigating; old figures are marked.
+- **HUD traffic bar** under the battery lines when your route comes with traffic data. No next turn on the HUD.
+- **Low-speed emergency braking** and **Rear fog light** cards; On shows in red.
+- Nearby Charger closes after charging; battery at arrival turns red at 5 % or less.
+
 ## Zeekret Dash 1.33 beta 13 (pre-release)
 - **HUD traffic bar fixed:** it now shows whenever your route comes with traffic data, also while Zeekret+ sends
   the route.
