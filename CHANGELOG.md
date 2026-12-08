@@ -2,6 +2,16 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.34 beta 1 (pre-release)
+- **Night dim for the whole screen:** when the car reports night, the whole head-unit screen darkens, over every
+  app (Google Maps too). Touches still work. It comes off in R so the reversing camera stays bright, and the
+  blindspot pictures, mirror and buttons stay bright above it. Off until you switch it on.
+- **☾ Night dim card** on Home and the floating panel, in the Automation card's place (Automation is in the side
+  menu). Tap = on / off. **Hold** for a darkness slider, 10-80 % in 10 % steps, shown on the screen as you slide.
+  Also under Blindspot ▸ Screen dim, and as an automation action.
+- **Home rows 1-2:** Blindspot camera, Show it on, Car's blindspot lamp; then Rearview mirror, Mirror view,
+  Low-speed emergency braking.
+
 ## Zeekret Dash 1.34 (release)
 The 1.33 betas, now the release:
 - **Charge-to % at a planned charging stop**, worked out on the car, with a choice of reserve (10, 20 or 30 %), and a
