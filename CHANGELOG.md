@@ -2,6 +2,12 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.33 beta 12 (pre-release)
+- **No next turn on the HUD any more:** it is clear on the main screen.
+- **HUD traffic bar is back** at its old place under the battery lines, when your route comes with traffic data.
+- **Low-speed emergency braking** and **Rear fog light** cards show On in red, like the other cards (Home and the
+  floating panel).
+
 ## Zeekret Dash 1.33 beta 11 (pre-release)
 - **Next turn, simpler:** no road name on the HUD. The arrow and the distance are always shown (the distance back
   at the larger size, "0 m" at the turn until the next one), with the lanes beside them at junctions.
