@@ -2,6 +2,12 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.34 beta 4 (pre-release)
+- **Send battery % to my Android box** (Battery at arrival page, off until you switch it on): for Zeekret+ on an
+  Android box in the car, so Google Maps there can plan with the car's real battery. Sent encrypted, about once a
+  minute; needs Battery at arrival on and internet in the car.
+- Everything from 1.34 beta 3.
+
 ## Zeekret Dash 1.34 beta 3 (pre-release)
 - **Battery at arrival is always worked out by Zeekret Dash** from what it learned from your own driving (town and
   highway apart), whichever phone app sends the route, and it corrects itself during every trip. Until it has
