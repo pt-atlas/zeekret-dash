@@ -2,6 +2,13 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.34 beta 2 (pre-release)
+- **Battery at arrival learns by itself:** Zeekret Dash measures every 1 % of battery against the km you drove in town
+  and on the highway, and learns a town figure and a highway figure from your own driving (the last ~300 km count
+  most). A route gets the right mix of the two from its average speed, and during the trip the battery really used
+  corrects the rest of the estimate (at most ±15 %). Until it has learned enough, it uses the car's own range.
+- Everything from 1.34 beta 1.
+
 ## Zeekret Dash 1.34 beta 1 (pre-release)
 - **Night dim for the whole screen:** when the car reports night, the whole head-unit screen darkens, over every
   app (Google Maps too). Touches still work. It comes off in R so the reversing camera stays bright, and the
