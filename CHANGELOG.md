@@ -2,6 +2,12 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.34 beta 3 (pre-release)
+- **Battery at arrival is always worked out by Zeekret Dash** from what it learned from your own driving (town and
+  highway apart), whichever phone app sends the route, and it corrects itself during every trip. Until it has
+  learned enough, it uses the figure the phone sends.
+- Everything from 1.34 beta 2.
+
 ## Zeekret Dash 1.34 beta 2 (pre-release)
 - **Battery at arrival learns by itself:** Zeekret Dash measures every 1 % of battery against the km you drove in town
   and on the highway, and learns a town figure and a highway figure from your own driving (the last ~300 km count
