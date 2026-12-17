@@ -2,6 +2,14 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.35 (release)
+The 1.34 betas, now the release:
+- **Night dim for the whole screen** when the car reports night, over every app; off in R so the reversing camera
+  stays bright. **☾ Night dim card** on Home and the floating panel: tap = on / off, hold for a 10-80 % slider.
+- **Battery at arrival learns by itself** from your own driving, town and highway apart, and corrects itself during
+  every trip, whichever phone app sends the route.
+- **Send battery % to my Android box** (off until you switch it on), for Zeekret+ on an Android box in the car.
+
 ## Zeekret Dash 1.34 beta 4 (pre-release)
 - **Send battery % to my Android box** (Battery at arrival page, off until you switch it on): for Zeekret+ on an
   Android box in the car, so Google Maps there can plan with the car's real battery. Sent encrypted, about once a
