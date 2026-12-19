@@ -2,6 +2,14 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 1 (pre-release)
+- **Regenerative braking** on the Car page: Off / Low / Medium / High, how strongly the car slows down when you lift
+  off. Also an automation action. **Not tested on a car yet:** try it parked first and check the car's own menu.
+- **At start-up** (off until you pick a level): sets your level each time the car is switched on, only while it stands
+  still, and checks that the car kept it. You can still change it during the drive.
+- **Search car signals** is back under Find a car setting (Car page, read-only).
+- Everything from 1.35.
+
 ## Zeekret Dash 1.35 (release)
 The 1.34 betas, now the release:
 - **Night dim for the whole screen** when the car reports night, over every app; off in R so the reversing camera
