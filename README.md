@@ -165,7 +165,7 @@ On the **Car** page, and as Home cards for the main ones.
 | Acceleration mode | Comfort / Normal / Sport | Changes at once, also while driving |
 | Steering | Comfort / Standard / Sport | The car's Custom drive mode setting |
 | Damping | Comfort / Standard / Sport | **Performance trim only.** The car doesn't report it, so the app shows the last choice it sent |
-| Regenerative braking | Off / Low / Medium / High | New in 1.36 beta 1, not tested on a car yet. **At start-up** sets your level each time the car is switched on, while it stands still |
+| Regenerative braking | Off / Low / Standard / Strong | New in the 1.36 betas. On firmware 2.1.1 the car keeps Low, but Off goes back to Standard; Dash tells you when a level wasn't kept. **At start-up** sets your level each time the car is switched on, while it stands still |
 | Sunroof shade | Closed / 25 / 50 / 75 % / Open | The car decides when the shade may move |
 | Rear fog light | On / Off | Only while the headlights are on |
 | Low-speed emergency braking | On / Off | When off, the car won't brake for you at low speed |

@@ -2,6 +2,14 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 2 (pre-release)
+- **Regenerative braking** levels are now named **Off / Low / Standard / Strong** (Standard and High in the car's menu
+  on firmware 2.1.1).
+- A few seconds after you tap a level, Dash checks what the car really kept and tells you if it's another one. On
+  firmware 2.1.1 the car keeps Low, but **Off goes back to Standard**.
+- **At start-up** stops after two tries when the car doesn't keep the level, instead of trying for up to 90 seconds.
+- Everything from 1.36 beta 1.
+
 ## Zeekret Dash 1.36 beta 1 (pre-release)
 - **Regenerative braking** on the Car page: Off / Low / Medium / High, how strongly the car slows down when you lift
   off. Also an automation action. **Not tested on a car yet:** try it parked first and check the car's own menu.
