@@ -2,6 +2,12 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 4 (pre-release)
+- **Fix: the turn signal opens the blindspot camera again** (broken in 1.36 betas 2 and 3). When Dash started, the
+  turn-signal reader could ask for the car while another part was still connecting, get no answer and never try again.
+  Now the car connection is set up by one part at a time and tried again every 5 seconds if it fails.
+- Everything from 1.36 beta 3.
+
 ## Zeekret Dash 1.36 beta 3 (pre-release)
 - **Known problem:** on 1.36 beta 2 the turn signal stopped opening the blindspot camera on one car (the steering-turn
   camera still worked; 1.35 works). The cause isn't found yet, so this beta may have it too. If you rely on the turn-signal
