@@ -2,6 +2,13 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 3 (pre-release)
+- **Known problem:** on 1.36 beta 2 the turn signal stopped opening the blindspot camera on one car (the steering-turn
+  camera still worked; 1.35 works). The cause isn't found yet, so this beta may have it too. If you rely on the turn-signal
+  camera, stay on the release (1.35).
+- The fault log now writes a "Turn signals: ..." line each time the car's turn-signal readings change, to find the cause.
+- Everything from 1.36 beta 2.
+
 ## Zeekret Dash 1.36 beta 2 (pre-release)
 - **Regenerative braking** levels are now named **Off / Low / Standard / Strong** (Standard and High in the car's menu
   on firmware 2.1.1).
