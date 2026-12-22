@@ -2,6 +2,12 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 5 (pre-release)
+- **Hidden errors now show in the fault log.** When a part of Dash failed (camera, mirror, recorder, navigation,
+  automations, car readings) and the app carried on, nothing was written. Now the first error of each kind is noted,
+  without any places, links or codes. Nothing else changed.
+- Everything from 1.36 beta 4.
+
 ## Zeekret Dash 1.36 beta 4 (pre-release)
 - **Fix: the turn signal opens the blindspot camera again** (broken in 1.36 betas 2 and 3). When Dash started, the
   turn-signal reader could ask for the car while another part was still connecting, get no answer and never try again.
