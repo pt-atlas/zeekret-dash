@@ -2,6 +2,12 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 6 (pre-release)
+- **New: 2nd row AC On / Off**, on the Car page and as an Automation action (for example: car switched on → 2nd row AC
+  off). Try it once while parked: Dash checks 5 seconds later what the car really did. On the Car page it tells you if
+  the car didn't keep it, and the fault log notes it for automations too.
+- Everything from 1.36 beta 5.
+
 ## Zeekret Dash 1.36 beta 5 (pre-release)
 - **Hidden errors now show in the fault log.** When a part of Dash failed (camera, mirror, recorder, navigation,
   automations, car readings) and the app carried on, nothing was written. Now the first error of each kind is noted,
