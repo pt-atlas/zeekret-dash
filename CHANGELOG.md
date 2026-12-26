@@ -2,6 +2,13 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 8 (pre-release)
+- **Side view at low speed: no more fisheye.** The picture is now straightened like the blindspot view, looking straight
+  out from the side of the car.
+- **New: Zoom for the side view** (70–300 %), next to Height: Blindspot ▸ Camera ▸ Safety ▸ Adjust side view. Not yet
+  tried in a car: check the picture once before you rely on it.
+- Everything from 1.36 beta 7.
+
 ## Zeekret Dash 1.36 beta 7 (pre-release)
 - **New: Side view at low speed** (Blindspot ▸ Camera ▸ Safety, off by default). Below 25 km/h the side camera shows the
   view beside the car (motorbikes, kerb) instead of the blindspot view, and goes back above 28 km/h. Works on the head
