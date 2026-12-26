@@ -2,6 +2,13 @@
 
 Zeekret Dash for the Zeekr 7X head unit. Download the latest from **[zeekret.pages.dev](https://zeekret.pages.dev/)** on the car's screen.
 
+## Zeekret Dash 1.36 beta 7 (pre-release)
+- **New: Side view at low speed** (Blindspot ▸ Camera ▸ Safety, off by default). Below 25 km/h the side camera shows the
+  view beside the car (motorbikes, kerb) instead of the blindspot view, and goes back above 28 km/h. Works on the head
+  unit and the HUD; the mirror keeps its own view. **Adjust side view height** opens Aim, where you set how high it looks.
+  Not yet tried in a car: check the picture once while parked or driving slowly before you rely on it.
+- Everything from 1.36 beta 6.
+
 ## Zeekret Dash 1.36 beta 6 (pre-release)
 - **New: 2nd row AC On / Off**, on the Car page and as an Automation action (for example: car switched on → 2nd row AC
   off). Try it once while parked: Dash checks 5 seconds later what the car really did. On the Car page it tells you if

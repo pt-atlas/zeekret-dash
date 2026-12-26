@@ -78,6 +78,7 @@ Indicate, and the camera on that side appears. It goes away when the indicator s
 ### Safety extras (Blindspot ▸ Camera ▸ Safety)
 | Feature | What it does | Default |
 |---|---|---|
+| Side view at low speed | Below 25 km/h the side camera shows the view beside the car instead of the blindspot view, back above 28 km/h; its height is set in Aim | Off |
 | Stay up until the wheel is straight | If you cancel the indicator mid-turn, the camera stays until the wheel is straight again | On |
 | Turn without indicator | Below 30 km/h, turning the wheel more than 90° without indicating shows that side | On |
 | Forgot-to-indicate check | Above 60 km/h, a quick steering move without the indicator shows that side (Low / Medium / High) | On |
